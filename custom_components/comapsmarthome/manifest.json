@@ -1,0 +1,12 @@
+{
+  "codeowners": ["@Monnufacture"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Monnufacture/hass-comapsmarthome",
+  "issue_tracker": "https://github.com/Monnufacture/hass-comapsmarthome/issues",
+  "domain": "comapsmarthome",
+  "iot_class": "cloud_polling",
+  "name": "comapsmarthome",
+  "requirements": ["httpx","bidict"],
+  "version": "1.2.0"
+}
